@@ -1,0 +1,6 @@
+{
+  "name": "The Educators Management System",
+  "description": "A polished, Android-style school management portal for tracking students, logging calls, managing daily reminders, and automating bulk SMS sending with detailed reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
